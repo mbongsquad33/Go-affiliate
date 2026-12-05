@@ -1,0 +1,18 @@
+
+{
+  "name": "GO AFFILIATE",
+  "short_name": "GO AFFILIATE",
+  "description": "Sahabat Affiliate, Teman Bertumbuh, Partner Meraih Cuan.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fc",
+  "theme_color": "#1457d9",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
